@@ -50,10 +50,10 @@
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.0",
     "@opentelemetry/api": "^1.9.1",
-    "@opentelemetry/exporter-trace-otlp-http": "^0.218.0",
-    "@opentelemetry/resources": "^2.7.1",
-    "@opentelemetry/sdk-trace-base": "^2.7.1",
-    "@opentelemetry/sdk-trace-node": "^2.7.1",
+    "@opentelemetry/exporter-trace-otlp-http": "^0.223.2",
+    "@opentelemetry/resources": "^2.12.1",
+    "@opentelemetry/sdk-trace-base": "^2.12.1",
+    "@opentelemetry/sdk-trace-node": "^2.12.1",
     "@opentelemetry/semantic-conventions": "^1.41.1",
     "@types/glob": "^8.1.0",
     "@types/node": "^22.13.5",
@@ -61,12 +61,12 @@
     "axios": "^1.20.0",
     "dotenv": "^16.4.7",
     "express": "^5.0.1",
-    "glob": "^12.0.0",
+    "glob": "^15.0.5",
     "js-tiktoken": "^1.0.19",
     "sqlite3": "^6.0.1",
     "typescript": "^5.7.3",
     "uuid": "^11.1.0",
-    "ws": "^8.20.1"
+    "ws": "^8.23.2"
   },
   "devDependencies": {
     "@jest/globals": "^29.7.0",
@@ -88,9 +88,13 @@
     "typescript-eslint": "^8.26.1"
   },
   "overrides": {
-    "brace-expansion": "^5.0.6",
-    "hono": "^4.12.23",
+    "brace-expansion": "^5.0.12",
+    "hono": "^4.13.16",
+    "node-gyp": "^13.2.0",
     "npm": "^11.16.0",
-    "qs": "^6.15.2"
+    "qs": "^6.16.1",
+    "sqlite3": {
+      "tar": "^8.0.2"
+    }
   }
 }
