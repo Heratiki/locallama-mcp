@@ -1,3 +1,10 @@
+## [1.35.5](https://github.com/Heratiki/locallama-mcp/compare/v1.35.4...v1.35.5) (2026-12-15)
+
+
+### Bug Fixes
+
+* **deps:** resolve Dependabot security alerts ([#178](https://github.com/Heratiki/locallama-mcp/issues/178)) ([04d6320](https://github.com/Heratiki/locallama-mcp/commit/04d6320ee1733b6b6580aec2abcf60ff872c3f5d))
+
 ## [1.35.4](https://github.com/Heratiki/locallama-mcp/compare/v1.35.3...v1.35.4) (2026-11-03)
 
 
